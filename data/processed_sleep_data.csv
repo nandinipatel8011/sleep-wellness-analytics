@@ -1,0 +1,375 @@
+person_id,gender,age,occupation,sleep_duration,quality_of_sleep,physical_activity_level,stress_level,bmi_category,blood_pressure,heart_rate,daily_steps,sleep_disorder,high_fatigue,fatigue_category,micro_rest_recommendation
+1,Male,27,Software Engineer,6.1,6,42,6,Overweight,126/83,77,4200,,0,Moderately Fatigued,10–15 min short rest break
+2,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,,0,Moderately Fatigued,10–15 min short rest break
+3,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,,0,Moderately Fatigued,10–15 min short rest break
+4,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea,1,Highly Fatigued,20–30 min micro-rest between 2–4 PM
+5,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea,1,Highly Fatigued,20–30 min micro-rest between 2–4 PM
+6,Male,28,Software Engineer,5.9,4,30,8,Obese,140/90,85,3000,Insomnia,1,Highly Fatigued,20–30 min micro-rest between 2–4 PM
+7,Male,29,Teacher,6.3,6,40,7,Obese,140/90,82,3500,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+8,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+9,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+10,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+11,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+12,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+13,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+14,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+15,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+16,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+17,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+18,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+19,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+20,Male,30,Doctor,7.6,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+21,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+22,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+23,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+24,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+25,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+26,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+27,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+28,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+29,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+30,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+31,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+32,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+33,Female,31,Nurse,7.9,8,75,4,Normal Weight,117/76,69,6800,,0,Well Rested,Maintain current sleep and activity routine
+34,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+35,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+36,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+37,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+38,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+39,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+40,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+41,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+42,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+43,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+44,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+45,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+46,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+47,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+48,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+49,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+50,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+51,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,,0,Well Rested,Maintain current sleep and activity routine
+52,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,,0,Well Rested,Maintain current sleep and activity routine
+53,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+54,Male,32,Doctor,7.6,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+55,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+56,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+57,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+58,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+59,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+60,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+61,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+62,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+63,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+64,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+65,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+66,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+67,Male,32,Accountant,7.2,8,50,6,Normal Weight,118/76,68,7000,,0,Moderately Fatigued,10–15 min short rest break
+68,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+69,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,,0,Moderately Fatigued,10–15 min short rest break
+70,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,,0,Moderately Fatigued,10–15 min short rest break
+71,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+72,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+73,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+74,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+75,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+76,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+77,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+78,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+79,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+80,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,,0,Moderately Fatigued,10–15 min short rest break
+81,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea,1,Highly Fatigued,20–30 min micro-rest between 2–4 PM
+82,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea,1,Highly Fatigued,20–30 min micro-rest between 2–4 PM
+83,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,,0,Moderately Fatigued,10–15 min short rest break
+84,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,,0,Moderately Fatigued,10–15 min short rest break
+85,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+86,Female,35,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+87,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+88,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+89,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+90,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+91,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+92,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+93,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+94,Male,35,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+95,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,Insomnia,0,Well Rested,Maintain current sleep and activity routine
+96,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+97,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+98,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+99,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+100,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+101,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+102,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+103,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+104,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+105,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+106,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+107,Female,37,Nurse,6.1,6,42,6,Overweight,126/83,77,4200,,0,Moderately Fatigued,10–15 min short rest break
+108,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+109,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+110,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+111,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+112,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+113,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+114,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+115,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+116,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+117,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+118,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+119,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+120,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+121,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+122,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+123,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+124,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+125,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+126,Female,37,Nurse,7.5,8,60,4,Normal Weight,120/80,70,8000,,0,Well Rested,Maintain current sleep and activity routine
+127,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+128,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+129,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+130,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+131,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+132,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+133,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+134,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+135,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+136,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+137,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+138,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+139,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+140,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+141,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+142,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+143,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+144,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+145,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+146,Female,38,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+147,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+148,Male,39,Engineer,6.5,5,40,7,Overweight,132/87,80,4000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+149,Female,39,Lawyer,6.9,7,50,6,Normal Weight,128/85,75,5500,,0,Moderately Fatigued,10–15 min short rest break
+150,Female,39,Accountant,8.0,9,80,3,Normal Weight,115/78,67,7500,,0,Well Rested,Maintain current sleep and activity routine
+151,Female,39,Accountant,8.0,9,80,3,Normal Weight,115/78,67,7500,,0,Well Rested,Maintain current sleep and activity routine
+152,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+153,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+154,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+155,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+156,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+157,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+158,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+159,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+160,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+161,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+162,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77,73,7300,,0,Moderately Fatigued,10–15 min short rest break
+163,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77,73,7300,,0,Moderately Fatigued,10–15 min short rest break
+164,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+165,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,,0,Moderately Fatigued,10–15 min short rest break
+166,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+167,Male,41,Engineer,7.3,8,70,6,Normal Weight,121/79,72,6200,,0,Moderately Fatigued,10–15 min short rest break
+168,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,,0,Moderately Fatigued,10–15 min short rest break
+169,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,,0,Moderately Fatigued,10–15 min short rest break
+170,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+171,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+172,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+173,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+174,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+175,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+176,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+177,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+178,Male,42,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+179,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+180,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+181,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+182,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+183,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+184,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+185,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+186,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+187,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+188,Male,43,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+189,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+190,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+191,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+192,Male,43,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+193,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+194,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+195,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+196,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+197,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+198,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+199,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+200,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+201,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+202,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+203,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+204,Male,43,Engineer,6.9,6,47,7,Normal Weight,117/76,69,6800,,0,Moderately Fatigued,10–15 min short rest break
+205,Male,43,Engineer,7.6,8,75,4,Overweight,122/80,68,6800,,0,Well Rested,Maintain current sleep and activity routine
+206,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+207,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+208,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+209,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+210,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+211,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+212,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+213,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+214,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+215,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+216,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+217,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+218,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,,0,Moderately Fatigued,10–15 min short rest break
+219,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+220,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+221,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+222,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+223,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+224,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+225,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+226,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+227,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+228,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+229,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+230,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+231,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+232,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+233,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+234,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+235,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+236,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+237,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+238,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+239,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+240,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+241,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+242,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+243,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+244,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+245,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+246,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+247,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+248,Male,44,Engineer,6.8,7,45,7,Overweight,130/85,78,5000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+249,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,,0,Moderately Fatigued,10–15 min short rest break
+250,Male,44,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,,0,Moderately Fatigued,10–15 min short rest break
+251,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+252,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+253,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+254,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+255,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+256,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+257,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+258,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+259,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+260,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+261,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+262,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,,0,Moderately Fatigued,10–15 min short rest break
+263,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,,0,Moderately Fatigued,10–15 min short rest break
+264,Female,45,Manager,6.9,7,55,5,Overweight,125/82,75,5500,,0,Moderately Fatigued,10–15 min short rest break
+265,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+266,Female,48,Nurse,5.9,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,1,Highly Fatigued,20–30 min micro-rest between 2–4 PM
+267,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+268,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,,0,Moderately Fatigued,10–15 min short rest break
+269,Female,49,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+270,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+271,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+272,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+273,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+274,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+275,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+276,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+277,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+278,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+279,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+280,Female,50,Engineer,8.3,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+281,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,,0,Moderately Fatigued,10–15 min short rest break
+282,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+283,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+284,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+285,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+286,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+287,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+288,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+289,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+290,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+291,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+292,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+293,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+294,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+295,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+296,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+297,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+298,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+299,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+300,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+301,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+302,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+303,Female,51,Nurse,7.1,7,55,6,Normal Weight,125/82,72,6000,,0,Moderately Fatigued,10–15 min short rest break
+304,Female,51,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+305,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+306,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,0,Moderately Fatigued,10–15 min short rest break
+307,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+308,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+309,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+310,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+311,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+312,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,0,Moderately Fatigued,10–15 min short rest break
+313,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+314,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+315,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+316,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,Insomnia,0,Well Rested,Maintain current sleep and activity routine
+317,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+318,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+319,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+320,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+321,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+322,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+323,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+324,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+325,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+326,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+327,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+328,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+329,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+330,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+331,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+332,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+333,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+334,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+335,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+336,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+337,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+338,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+339,Female,54,Engineer,8.5,9,30,3,Normal,125/80,65,5000,,0,Well Rested,Maintain current sleep and activity routine
+340,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+341,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+342,Female,56,Doctor,8.2,9,90,3,Normal Weight,118/75,65,10000,,0,Well Rested,Maintain current sleep and activity routine
+343,Female,56,Doctor,8.2,9,90,3,Normal Weight,118/75,65,10000,,0,Well Rested,Maintain current sleep and activity routine
+344,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+345,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+346,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+347,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+348,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+349,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+350,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+351,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+352,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+353,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+354,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+355,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+356,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+357,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+358,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+359,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+360,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,,0,Well Rested,Maintain current sleep and activity routine
+361,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+362,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+363,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+364,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+365,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+366,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+367,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+368,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+369,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+370,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+371,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+372,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+373,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
+374,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,0,Well Rested,Maintain current sleep and activity routine
